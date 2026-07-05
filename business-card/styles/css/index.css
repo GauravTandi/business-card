@@ -1,0 +1,53 @@
+body {
+    margin: 20px;
+    background-color: rgb(36, 35, 35);
+}
+
+.avatar {
+    width: 150px;
+    border-radius: 100px;
+    border: 2px solid aqua;
+}
+
+.card {
+    width: 400px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    margin-top: 50px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 20px;
+    padding: 20px;
+    background-color: cornflowerblue;
+    color: rgb(47, 46, 46);
+}
+
+.border-aqua {
+    border-top: 7px solid aqua;
+    border-bottom: 9px solid rgb(4, 98, 81);
+    border-left: 9px solid rgb(4, 98, 81);
+    border-right: 7px solid aqua;
+}
+
+.change a:hover {
+    color: rgb(3, 100, 255);
+    background-color: aquamarine;
+    border-radius: 90px;
+}
+.change h4:hover {
+    color: rgb(3, 100, 255);
+    background-color: aquamarine;
+    border-radius: 90px;
+    margin: 0;
+}
+.change p:hover {
+    color: rgb(3, 100, 255);
+    background-color: aquamarine;
+    border-radius: 10px;
+}
+
+.change a {
+    text-decoration: none;
+    color: rgb(35, 28, 28);
+}
